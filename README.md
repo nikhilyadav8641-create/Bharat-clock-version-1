@@ -1,3 +1,4 @@
+This is simple bharat clock with no functionality 
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
